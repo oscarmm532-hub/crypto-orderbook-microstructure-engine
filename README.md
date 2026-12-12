@@ -7,10 +7,10 @@ A high-frequency market microstructure analytics and short-term alpha engine bui
 ## Market Microstructure Architecture
 ```mermaid
 flowchart LR
-    A[L2 Order Book Ladder<br/>Bid/Ask Depths & Spread (bps)] --> B[Microstructure Signal Extractor<br/>L1/L5 OBI & Weighted Micro-Price]
-    A --> C[Liquidity Sweep Simulator<br/>VWAP & Execution Slippage (bps)]
-    B --> D[Gradient Boosting Classifier<br/>Next-Tick Mid-Price Direction]
-    C --> E[Streamlit Quant Console<br/>Depth Curve • Slippage • L2 Ladder]
+    A["L2 Order Book Ladder<br/>Bid/Ask Depths & Spread (bps)"] --> B["Microstructure Signal Extractor<br/>L1/L5 OBI & Weighted Micro-Price"]
+    A --> C["Liquidity Sweep Simulator<br/>VWAP & Execution Slippage (bps)"]
+    B --> D["Gradient Boosting Classifier<br/>Next-Tick Mid-Price Direction"]
+    C --> E["Streamlit Quant Console<br/>Depth Curve • Slippage • L2 Ladder"]
     D --> E
 ```
 
